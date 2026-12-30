@@ -1,11 +1,28 @@
 # ランダム抽選JP
 
-候補からランダムに抽選・サイコロするシンプルなAndroidアプリです。
+候補の中からランダムに1つ選ぶ抽選とサイコロができるアプリです。
 
+## 使い方
+
+候補を1行ずつ入力して抽選ボタンを押すか、サイコロを振ります。
+
+## 対応範囲
+
+- 候補は改行区切りで入力します。
+- Android 8.0（API 26）以上
+- 日本語UI、単一Activity、権限は最小限
 - パッケージ: `jp.randomjp.app`
 - バージョン: 0.1.0（versionCode 1）
 - minSdk 26 / targetSdk 34
-- 日本語UI、単一Activity、権限は最小限
+
+## ダウンロード
+
+[Releases](https://github.com/takasikarimei/randomjp/releases) からAPKをダウンロードしてインストールしてください。
+
+## 注意
+
+- 実機での動作は未確認です。署名・zipalignの検証は済んでいます。
+- インストールは自己責任でお願いします。
 
 ## ビルド
 
@@ -19,4 +36,6 @@ export KEYSTORE_PASS=$(cat .keystore-pass)
 ./build.sh
 ```
 
-※実機での動作は未確認です。
+## ライセンス
+
+MIT License（LICENSE参照）
